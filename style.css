@@ -510,6 +510,31 @@ header {
     pointer-events: none;
 }
 
+.contato-links {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.contato-link {
+  font-family: var(--font-secundary);
+  font-size: 1.2rem;
+  color: #4b4b4b;
+  transition: color 0.3s;
+}
+
+.contato-link i {
+  margin-right: 0.4rem;
+  color: #6a3093;
+}
+
+.contato-link:hover {
+  color: #6a3093;
+}
+
 .sessao-orcamento{
   width: 100%;
   height: 100vh;
